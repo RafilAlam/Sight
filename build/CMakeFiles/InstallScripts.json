@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/rafil/Projects/Sight/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
